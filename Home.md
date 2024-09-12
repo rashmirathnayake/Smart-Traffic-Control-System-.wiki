@@ -12,16 +12,21 @@ Pros:
 
 * Accuracy: Thermal cameras can detect vehicles even in low visibility conditions (e.g., fog, darkness).
 * Non-Intrusive: They don’t rely on physical sensors embedded in the road.
+
 Cons:
 
 * Cost: Thermal cameras can be expensive to install and maintain.
 * Limited Object Information: They may not provide detailed information about vehicle types or speeds.
+
 Normal Cameras:
+
 Pros:
 
 * Cost-Effective: Normal cameras are widely available and affordable.
 * High Resolution: They can capture detailed images and video.
+
 Cons:
+
 * Visibility Challenges: Normal cameras may struggle in adverse weather conditions (e.g., rain, glare).
 * Dependency on Lighting: Proper lighting is crucial for accurate detection.
 
